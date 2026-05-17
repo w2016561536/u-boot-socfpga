@@ -205,7 +205,7 @@ const u8 sys_mgr_init_table[] = {
 	0, /* SPIS0USEFPGA */
 	0, /* CAN0USEFPGA */
 	0, /* I2C0USEFPGA */
-	1, /* SDMMCUSEFPGA */
+	0, /* SDMMCUSEFPGA */
 	0, /* QSPIUSEFPGA */
 	0, /* SPIS1USEFPGA */
 	0, /* RGMII0USEFPGA */
